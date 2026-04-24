@@ -1,0 +1,280 @@
+*
+{
+    text-decoration: none;
+    
+}
+.inter-List 
+{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+.Navbar
+{
+    background-color: #FFFFFF;
+    font-family: inter;
+    ;
+}
+.Navdiv
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo
+{
+    color: #0F172A;
+    display: inline-block;
+    h2
+    {
+        display: inline;
+        position: relative;
+        top: -10px;
+    }   
+}
+.List
+{
+    li
+    {
+        list-style: none;
+        display: inline-block;
+    }
+    li a
+    {
+        font-weight: 600;
+        font-size: 14;
+        color: #0F172A;
+        margin-right: 40px;
+    }
+}
+.inter-Container
+{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+.Flex
+{
+    display: flex;
+}
+.Container 
+{
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    background-color: #E2E8F0;
+    gap: 64px; 
+    padding: 128px 40px 160px 40px;
+    h1
+    {
+        font-family:"Inter";
+        font-weight: 900;
+        font-size: 72px;
+        letter-spacing: 3.6px;
+        color: #070352;
+        margin-bottom: 10px;
+    }
+    p
+    {
+        margin-top: 0;
+        font-family:"Inter";
+        font-weight: 600;
+        color: #475569;
+        font-size: 24px;
+    }
+}
+.btn
+{
+    font-family:"Inter";
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #161083;
+    padding: 17px 32px 17px 32px;
+    border-radius: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+    a
+    {
+        color: #FFFFFF;
+    }
+}
+.btn:hover 
+{
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active 
+{
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.Section 
+{
+    display: flex;
+    background-color: #E2E8F0;
+    justify-content: center;
+    align-items: center;
+    padding-left: 64px;
+    padding-right: 17%;
+    img
+    {
+    border: 32px solid #FFFFFF;
+    border-radius: 32px;
+    }
+}
+.Container1
+{
+    padding-top: 96px;
+    margin-bottom: 0;
+    h1
+    {
+        font-family:"Inter";
+        letter-spacing: 1.25;
+        color: #5332FF;
+        text-transform: uppercase;
+        text-align: center;
+    }
+}
+.Divide
+{
+    display: flex;
+    justify-content: space-between;
+    gap: 90px;
+    margin-bottom: 96px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.Text1
+{
+    margin-top: 64px;
+    flex: 1;
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-family:"Inter";
+    h2
+    {
+        font-weight: bold;
+
+    }
+    p
+    {
+        font-size: 16px;
+        line-height: 1.5;
+        color: #475569;
+    }
+}
+.Divide1
+{
+    display: flex;
+    background-color: #E2E8F051;
+    padding: 96px 40px 96px;
+}
+.Story
+{
+    flex: 1;
+    align-items: flex-start;
+    flex-direction: column;
+    font-family: "Inter";
+    margin: 0px 32px 0px 40px;
+    h5
+    {
+        color: #F931B0;
+    }
+    h3
+    {
+        color: #070352;
+    }
+    p
+    {
+        font-size: 18px;
+        color: #475569;
+        line-height: 2;
+    }
+}
+.Img img
+{
+    flex: 1;
+    border-radius: 10px;
+    margin: 0px 40px 0px 32px;
+}
+.marketplace {
+  font-family: "Inter";
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  background: #0F172A;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  position: relative;
+  top: -10px;
+}
+
+.limited {
+  background: #F931B0;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  position: relative;
+  top: -10px;
+}
+
+.price {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #F931B0;
+  margin: 10px 0;
+}
+
+button {
+  background: #070352;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
