@@ -14,7 +14,7 @@
 {
     background-color: #FFFFFF;
     font-family: inter;
-    ;
+    position-anchor: initial;
 }
 .Navdiv
 {
@@ -126,6 +126,7 @@
 .Container1
 {
     padding-top: 96px;
+    padding-bottom: 96px;
     margin-bottom: 0;
     h1
     {
@@ -141,7 +142,7 @@
     display: flex;
     justify-content: space-between;
     gap: 90px;
-    margin-bottom: 96px;
+    margin-bottom: 192px;
     margin-left: 40px;
     margin-right: 40px;
 }
@@ -201,21 +202,33 @@
     border-radius: 10px;
     margin: 0px 40px 0px 32px;
 }
-.marketplace {
+.marketplace 
+{
   font-family: "Inter";
-  padding: 40px 20px;
+  padding: 96px 40px;
   text-align: center;
+  h5
+  {
+    color: #F931B0;
+  }
+  h1
+  {
+    margin-bottom: 50px;
+    color: #070352;
+  }
 }
 
-.product-grid {
+.product-grid 
+{
   display: flex;
   justify-content: center;
-  gap: 30px;
-  margin-top: 20px;
+  gap: 96px;
+  margin-top: 0px;
   flex-wrap: wrap;
 }
 
-.product-card {
+.product-card 
+{
   background: white;
   border-radius: 16px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -225,15 +238,23 @@
   cursor: pointer;
 }
 
-.product-card:hover {
+.product-card:hover 
+{
   transform: translateY(-6px);
   box-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
-.product-card img {
+.product-card img 
+{
   width: 100%;
   border-radius: 12px;
   margin-bottom: 12px;
+  position: relative;
+  display: inline-block;
+}
+.product-card h3
+{
+color: #070352;
 }
 
 .badge {
@@ -242,8 +263,8 @@
   padding: 4px 10px;
   border-radius: 12px;
   font-size: 12px;
-  position: relative;
-  top: -10px;
+  top: 25px;
+  left: 25px;
 }
 
 .limited {
@@ -252,11 +273,12 @@
   padding: 4px 10px;
   border-radius: 12px;
   font-size: 12px;
-  position: relative;
-  top: -10px;
+  top: 25px;
+  left: 25px;
 }
 
 .price {
+  display: inline-flex;
   font-size: 1.2em;
   font-weight: bold;
   color: #F931B0;
@@ -277,4 +299,73 @@ button {
 
 button:hover {
   background: #0056b3;
+}
+.Email_Cont
+{
+    font-family: "Inter";
+    background-color: #5332FF;
+    margin: 96px 152px;
+    padding: 80px;
+    border-radius: 42px;
+    
+    
+    h1
+    {
+        font-weight: 900;
+        font-size: 48px;
+        color: #FFFFFF;
+        text-align: center;
+        margin-top: 0;
+        margin-bottom: 50px;
+    }
+    p
+    {
+        font-size: 18px;
+        color: #FFFFFF;
+        text-align: center;
+        margin-top: 0px;
+        margin-bottom: 50px;
+
+    }
+}
+.Input
+{
+    display: inline-flex;
+    gap: 10px;
+    input
+    {
+        color: white;
+        background-color: #E2E8F040;
+        border: #5332FF;
+        width: 300px;
+        height: 40px;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 10px;
+    }
+    ::placeholder
+    {
+        color: #FFFFFF40;
+    }
+    button
+    {
+        border: none;
+        cursor: pointer;
+        padding: 8px 12px;
+        margin: 0 5px;
+        background-color: white;
+        color: #F931B0;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: box-shadow 0.2s ease;
+    }
+    button:hover 
+    {
+        box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    button:active 
+    {
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
 }
