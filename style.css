@@ -14,7 +14,10 @@
 {
     background-color: #FFFFFF;
     font-family: inter;
-    position-anchor: initial;
+    position: fixed;
+    width: 99%;
+    top: 0;
+    z-index: 1000;
 }
 .Navdiv
 {
@@ -25,9 +28,11 @@
 .logo
 {
     color: #0F172A;
-    display: inline-block;
+    display: inline-flex;
+    margin-right: 8px;
     h2
     {
+        margin-left: 8px;
         display: inline;
         position: relative;
         top: -10px;
@@ -330,7 +335,9 @@ button:hover {
 }
 .Input
 {
-    display: inline-flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     gap: 10px;
     input
     {
@@ -358,6 +365,7 @@ button:hover {
         font-weight: 600;
         box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         transition: box-shadow 0.2s ease;
+        width: auto;
     }
     button:hover 
     {
@@ -368,4 +376,82 @@ button:hover {
     {
         box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
     }
+}
+.footer {
+    background-color: #f5f7fa;
+    padding: 40px 60px;
+    font-family: Arial, sans-serif;
+    color: #6b7280;
+}
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 5px;
+}
+
+.footer-brand h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #0F172A;
+    font-weight: 900;
+    font-family: "Inter";
+}
+
+.tagline {
+    font-size: 14px;
+    font-family: 'Inter';
+}
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid #d1d5db;
+    text-decoration: none;
+    color: #6b7280;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #e5e7eb;
+}
+
+/* Divider */
+hr {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Bottom section */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.footer-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #6b7280;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
 }
