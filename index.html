@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style-1.css" />
+    <link rel="stylesheet" href="style.css" />
     <title>Stidget</title>
   </head>
   <body>
@@ -17,8 +17,9 @@
         <img src="Images_Upd/Logo.png" alt="logo">
         <span><hi>STIDGET</hi></span>
       </div>
-      <div class="nav-right">
-        <img src="Images_Upd/Cart.png" alt="YOur Cart">
+      <div class="nav-right" id="cart-btn">
+        <img src="Images_Upd/Cart.png" alt="Your Cart">
+        <span id="cart-count">0</span>
       </div>
     </nav>
 
@@ -40,9 +41,9 @@
         Vibes you can flaunt. Custom patches <br>that let you express your quirks,
         mood <br>and personality. Patch it. Style it. Own <br>your vibe.
       </p>
-
-      <button class="cta0">ORDER NOW → $220</button>
-
+      <a href="#Order">
+        <button class="cta0" >ORDER NOW → $220</button>
+      </a>
     </section>
     <section class="features">
 
@@ -124,7 +125,7 @@
       <a href="#" class="manifesto-link">READ FULL STORY →</a>
 
     </section>
-    <section class="shop">
+    <section class="shop" id="Order">
 
       <!-- HEADER -->
       <div class="shop-header">
@@ -145,7 +146,7 @@
       </div>
 
       <!-- PRODUCT CARD 1 -->
-      <div class="product-card">
+      <div class="product-card" data-id="1" data-name="PATCH LITE" data-price="99" data-image="Images_Upd/Patch_Lite.png">
        <div class="product-image">
          <span class="tag pink">STARTER</span>
          <img src="Images_Upd/Patch_Lite.png" alt="">
@@ -157,11 +158,12 @@
            <p>Single core LED</p>
          </div>
          <span class="price">$99</span>
+         <button class="add-cart-btn">ADD TO CART</button>
        </div>
       </div>
 
       <!-- PRODUCT CARD 2 -->
-      <div class="product-card">
+      <div class="product-card" data-id="2" data-name="PATCH PRO" data-price="159" data-image="Images_Upd/Patch_Pro.png">
         <div class="product-image dark">
           <span class="tag gradient">BEST SELLER</span>
           <img src="Images_Upd/Patch_Pro.png" alt="">
@@ -173,11 +175,12 @@
            <p>Full RGB Matrix</p>
          </div>
          <span class="price">$159</span>
+         <button class="add-cart-btn">ADD TO CART</button>
        </div>
       </div>
 
       <!-- PRODUCT CARD 3 -->
-      <div class="product-card">
+      <div class="product-card" data-id="3" data-name="PATCH PRO MAX" data-price="199" data-image="Images_Upd/Patch_Pro_Max.png">
         <div class="product-image dark">
           <span class="tag purple">ULTIMATE</span>
           <img src="Images_Upd/Patch_Pro_Max.png" alt="">
@@ -189,6 +192,7 @@
             <p>Flexible OLED Display</p>
           </div>
           <span class="price">$199</span>
+          <button class="add-cart-btn">ADD TO CART</button>
         </div>
       </div>
     </section>
@@ -240,5 +244,25 @@
         <a href="#"><img src="Images_Upd/Footer_Icon3.png" alt=""></a>
       </div>
     </footer>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <!-- CART DRAWER -->
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <h2>YOUR CART</h2>
+        <button id="closeCart">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <span id="cartTotal">$0</span>
+        </div>
+        <button class="checkout-btn">
+          CHECKOUT
+        </button>
+      </div>
+    </div>
+    <script src="index.js"></script>
   </body>
 </html> 
