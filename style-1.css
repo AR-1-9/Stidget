@@ -7,7 +7,26 @@
 
 body {
   background: #FFF0F2;
-  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 0;
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+  max-width: 451px;
+
+  background: #FFF0F2;
+
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 /* NAVBAR */
@@ -16,6 +35,12 @@ body {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+
+  background: #FFF0F2;
 }
 
 .nav-left {
@@ -38,10 +63,12 @@ body {
 /* HERO */
 .hero {
   display: flex;
+  width: 100%;
+
+  padding: 0 32px;
+
+  display: flex;
   flex-direction: column;
-  max-width: 640px;
-  margin-left: 32px;
-  padding: 0;
 }
 
 .hero-image {
@@ -123,7 +150,7 @@ h1 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  max-width: 451px;
+  width: 100%;
 }
 .features > * {
   width: 100%;
@@ -244,7 +271,7 @@ h1 {
 /* SECTION */
 .manifesto {
   background: #FFF0F2;
-  max-width: 451px;      /* same as previous section */
+  width: 100%;      /* same as previous section */
   margin: 0 auto;
   padding: 60px 20px;
   font-family: "Inter", sans-serif;
@@ -311,7 +338,7 @@ h1 {
 /* SECTION */
 .shop {
   background: #FFF0F2;
-  max-width: 451px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 50px 20px;
   font-family: "Inter", sans-serif;
@@ -444,7 +471,7 @@ h1 {
 }
 /* SECTION WRAPPER */
 .cta {
-  max-width: 451px;
+  max-width: 100%;
   margin: 128px auto;
   border-radius: 40px;
   padding: 50px 16px;
@@ -539,7 +566,7 @@ h1 {
 }
 /* FOOTER */
 .footer {
-  max-width: 451px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 50px 20px;
 
@@ -604,4 +631,28 @@ h1 {
 .footer-socials img:hover {
   transform: scale(1.15);
   opacity: 0.7;
+}
+
+@media (min-width: 768px) {
+
+  .app {
+    max-width: 520px;
+  }
+
+  .features-title,
+  .manifesto-title,
+  .cta-title {
+    font-size: 42px;
+  }
+
+  .patch,
+  .vibe {
+    font-size: 84px;
+  }
+
+  .desc,
+  .manifesto-text,
+  .cta-text {
+    font-size: 18px;
+  }
 }
