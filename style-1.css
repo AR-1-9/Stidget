@@ -11,7 +11,8 @@ body {
   display: flex;
   justify-content: center;
 
-  padding: 0;
+  padding-right: 30px;
+  padding-left: 30px;
   margin: 0;
 }
 
@@ -21,7 +22,7 @@ body {
 
   background: #FFF0F2;
 
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img {
@@ -35,10 +36,12 @@ img {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
+  padding-top: 15px;
+  padding-bottom: 10px;
+
   position: sticky;
   top: 0;
-
-  z-index: 1000;
+  z-index: 9999;
 
   background: #FFF0F2;
 }
@@ -152,9 +155,6 @@ h1 {
   align-items: center;
   width: 100%;
 }
-.features > * {
-  width: 100%;
-}
 
 /* TITLE */
 .features-title {
@@ -179,7 +179,6 @@ h1 {
 
 /* CARDS BASE */
 .card {
-  width: 100%;
   max-width: 387px;
   max-height: 344px;   /* prevents full stretch */
   
@@ -387,15 +386,25 @@ h1 {
 }
 /* CARD */
 .product-card {
-  margin-top: 32px;
-  margin-bottom: 32px;
+  width: 100%;
+  max-width: 420px;
+
+  margin: 32px auto;
 }
 
 /* IMAGE BOX */
 .product-image {
   position: relative;
+
+  width: 100%;
+  max-width: 420px;
+
+  margin: 0 auto 32px;
+
   border-radius: 48px;
   padding: 12px;
+
+  overflow: clip;
   background: #E3BDC6;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
   margin-bottom: 32px;
@@ -633,26 +642,69 @@ h1 {
   opacity: 0.7;
 }
 
+/* TABLET */
 @media (min-width: 768px) {
 
   .app {
-    max-width: 520px;
+    max-width: 700px;
   }
 
-  .features-title,
-  .manifesto-title,
-  .cta-title {
-    font-size: 42px;
+}
+
+/* DESKTOP */
+@media (min-width: 1200px) {
+
+  .app {
+    max-width: 1400px;
+
+    padding: 0 60px;
+  }
+
+}
+@media (min-width: 1200px) {
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 80px;
+
+    padding: 80px 0;
+  }
+
+  .hero-image,
+  .hero-content {
+    flex: 1;
+  }
+
+  .hero-image img {
+    max-width: 560px;
   }
 
   .patch,
   .vibe {
-    font-size: 84px;
+    font-size: 120px;
+    line-height: 0.95;
   }
 
-  .desc,
-  .manifesto-text,
-  .cta-text {
-    font-size: 18px;
+  .desc {
+    font-size: 24px;
+    line-height: 1.5;
+    max-width: 520px;
   }
+  .shop {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 40px;
+
+    align-items: start;
+  }
+
+  .shop-header {
+    grid-column: 1 / -1;
+  }
+
 }

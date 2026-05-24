@@ -11,7 +11,7 @@ body {
   display: flex;
   justify-content: center;
 
-  padding: 0;
+  padding: 30px;
   margin: 0;
 }
 
@@ -35,10 +35,8 @@ img {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
-  position: sticky;
-  top: 0;
+  padding-top: 50px;
 
-  z-index: 1000;
 
   background: #FFF0F2;
 }
